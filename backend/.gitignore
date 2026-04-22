@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+coverage/
+
+# editor
+.DS_Store
+.idea/
+.vscode/
+
+# misc
+npm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
